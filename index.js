@@ -1,1 +1,1 @@
-console.log('Ciao, Mondo!')
+console.log(5 + 7)
