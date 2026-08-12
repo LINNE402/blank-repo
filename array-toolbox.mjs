@@ -5,11 +5,13 @@ function sum(numbers){
     let total = 0
 
     for (let number in numbers) {
-        total += number
+        total += numbers[number]
     }
 
     return total
 }
+
+console.log(sum([3,4,5]))
 
 /**
  *  Returns the average of the numbers in an array. Return 0 if the array is empty.
@@ -28,6 +30,8 @@ function average(numbers){
     return total/i
 }
 
+console.log(average([1,2,3,4,5]))
+
 /**
  *  Returns a new array with duplicate values removed while preserving the original order.
  */
@@ -43,6 +47,8 @@ function unique(array){
     return uniqueValues
 }
 
+console.log(unique([1,2,3,4,5]))
+
 /**
  * Divides an array into smaller arrays containing no more than the specified number of elements.
  */
@@ -55,6 +61,8 @@ function chunk(array, size){
 
     return chunks
 }
+
+console.log(chunk([1,2,3,4,5], 2))
 
 /**
  *  Returns a new array containing the unique values found in both arrays.
@@ -70,3 +78,5 @@ function intersection(firstArray, secondArray){
 
     return inBoth
 }
+
+console.log(intersection([1,2,3,4,5], [1,3]))
